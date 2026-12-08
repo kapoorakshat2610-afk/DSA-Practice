@@ -247,6 +247,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2206-divide-array-into-equal-pairs) |
+| [2256-minimum-average-difference](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2293-min-max-game](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2293-min-max-game) |
 | [2365-task-scheduler-ii](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2365-task-scheduler-ii) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2367-number-of-arithmetic-triplets) |
@@ -615,6 +616,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1732-find-the-highest-altitude](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/2574-left-and-right-sum-differences) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/kapoorakshat2610-afk/DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Monotonic Queue
